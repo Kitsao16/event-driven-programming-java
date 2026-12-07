@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="15" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.university.StudentController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label style="-fx-font-size: 20px; -fx-font-weight: bold;" text="Student Management"/>
+
+    <HBox spacing="10">
+        <TextField fx:id="regField" prefWidth="140" promptText="Reg Number"/>
+        <TextField fx:id="firstNameField" prefWidth="140" promptText="First Name"/>
+        <TextField fx:id="lastNameField" prefWidth="140" promptText="Last Name"/>
+        <Button fx:id="saveButton" onAction="#handleSaveStudent" text="Save Student"/>
+    </HBox>
+
+    <TableView fx:id="studentTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colReg" prefWidth="180" text="Reg Number"/>
+            <TableColumn fx:id="colFirst" prefWidth="180" text="First Name"/>
+            <TableColumn fx:id="colLast" prefWidth="180" text="Last Name"/>
+        </columns>
+    </TableView>
+
+    <Label fx:id="statusLabel" text="Ready" textFill="BLUE"/>
+</VBox>
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="15" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.university.StudentController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label style="-fx-font-size: 20px; -fx-font-weight: bold;" text="Student Management"/>
+
+    <HBox spacing="10">
+        <TextField fx:id="regField" prefWidth="140" promptText="Reg Number"/>
+        <TextField fx:id="firstNameField" prefWidth="140" promptText="First Name"/>
+        <TextField fx:id="lastNameField" prefWidth="140" promptText="Last Name"/>
+        <Button fx:id="saveButton" onAction="#handleSaveStudent" text="Save Student"/>
+    </HBox>
+
+    <TableView fx:id="studentTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colReg" prefWidth="180" text="Reg Number"/>
+            <TableColumn fx:id="colFirst" prefWidth="180" text="First Name"/>
+            <TableColumn fx:id="colLast" prefWidth="180" text="Last Name"/>
+        </columns>
+    </TableView>
+
+    <Label fx:id="statusLabel" text="Ready" textFill="BLUE"/>
+</VBox>
